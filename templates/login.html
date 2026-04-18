@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin | {{ event.titulo }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <main class="login-shell">
+        <section class="login-card">
+            <p class="kicker">Area administrativa</p>
+            <h1 class="login-title">Entrar no painel</h1>
+            <p class="login-copy">
+                Essa etapa existe apenas para nao deixar a rota administrativa exposta diretamente.
+            </p>
+
+            <form method="post" class="login-form">
+                <div class="field">
+                    <label for="username">Usuario</label>
+                    <input id="username" type="text" name="username" value="{{ username }}" autocomplete="username">
+                </div>
+
+                <div class="field">
+                    <label for="password">Senha</label>
+                    <input id="password" type="password" name="password" autocomplete="current-password">
+                </div>
+
+                <button type="submit" class="primary-button">Entrar</button>
+            </form>
+
+            {% if erro %}
+                <div class="feedback feedback-error">
+                    <strong>Acesso negado</strong>
+                    <span>{{ erro }}</span>
+                </div>
+            {% endif %}
+        </section>
+    </main>
+</body>
+</html>

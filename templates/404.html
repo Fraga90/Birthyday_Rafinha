@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite nao encontrado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="not-found-page">
+    <main class="not-found-card">
+        <p class="kicker">Link invalido</p>
+        <h1>Esse convite nao existe.</h1>
+        <p>Volte para o link enviado pela organizacao do aniversario do {{ event.anfitriao }}.</p>
+    </main>
+</body>
+</html>
